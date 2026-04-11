@@ -4,7 +4,8 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Rock
+  - Rock 1
+  - Rock 2
   layers:
   - Default
   - TransparentFX
